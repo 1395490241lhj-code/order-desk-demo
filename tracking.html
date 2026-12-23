@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sample page</title><link rel="icon" href="data:,">
+<style>body{margin:0;background:#f4f6f8;color:#1d2a36;font:15px/1.6 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}main{max-width:640px;margin:48px auto;background:#fff;border-radius:12px;padding:28px 32px;box-shadow:0 1px 4px #0002}h1{font-size:21px;margin:0 0 4px}p{margin:6px 0}small{color:#5c6b78}ol{padding-left:20px}li{margin:8px 0}table{border-collapse:collapse;width:100%;margin-top:14px}td,th{border-bottom:1px solid #dde3e8;padding:8px 6px;text-align:left;font-weight:400}th{color:#5c6b78}</style></head>
+<body><main id="m"></main><script>
+(function(){
+  var q=new URLSearchParams(location.search),m=document.getElementById("m"),day=function(n){var d=new Date();d.setDate(d.getDate()+n);return new Intl.DateTimeFormat("sv-SE").format(d);};
+  function el(tag,text,to){var e=document.createElement(tag);if(text!=null)e.textContent=text;(to||m).appendChild(e);return e;}
+  function rows(list){var t=el("table");list.forEach(function(r){var tr=el("tr",null,t);el("th",r[0],tr);el("td",r[1],tr);});}
+  if(q.has("ndc")){el("h1","NDC "+(q.get("ndc")||"sample"));el("small","Invented listing for the demonstration");rows([["Product","Sample ingredient"],["Labeler","Example Labeler Inc."],["Package","1 bottle, sample size"],["Status","Sample entry"]]);}
+  else if(q.get("doc")==="niosh"){el("h1","Sample hazardous drug list");el("small","Invented page for the demonstration, not the public list");rows([["Methotrexate","Group 1 (sample)"],["Oxytocin","Group 2 (sample)"],["Ketoconazole","Not listed in this sample"]]);}
+  else if(q.get("doc")==="usage"){el("h1","Sample usage page");el("small","No account is connected in this demonstration");rows([["This week","32 % used (sample)"],["Resets",day(3)]]);}
+  else{var c=(q.get("c")||"Carrier").replace(/[^\w ]/g,""),n=(q.get("n")||"").slice(0,40);el("h1","Sample tracking"+(c?" - "+c:""));el("small","Invented page for the demonstration. Nothing was sent to a carrier.");rows([["Number",n||"(enter a number in the app)"],["Status","Delivered (sample)"]]);
+    var o=el("ol");[[-2,"Picked up at the sample warehouse"],[-1,"Arrived at the example sorting centre"],[0,"Delivered, signed by R. SAMPLE"]].forEach(function(x){el("li",day(x[0])+"  "+x[1],o);});}
+})();
+</script></body></html>

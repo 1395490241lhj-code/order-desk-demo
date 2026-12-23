@@ -1,0 +1,1 @@
+import"./rolldown-runtime-172b2687.js";import{n as e,t}from"./jsx-runtime-b771600d.js";e();var n=t(),r=e=>e?.model&&e.switchedFrom?(e.switchedPart?`其中一部分由 `:`这次由 `)+e.model+` 回答，不是所选的 `+e.switchedFrom:null;function i({by:e}){let t=r(e);return t?(0,n.jsx)(`small`,{className:`muted`,"data-testid":`ai-model-switch`,children:t}):null}export{i as t};
