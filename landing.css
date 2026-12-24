@@ -1,0 +1,46 @@
+/* The two pages about the demo (en/, zh/). Plain CSS, the colours and corners of the app. */
+@font-face{font-family:Geist;src:url(./assets/Geist-cf1a0382.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--ink:#181818;--ink-2:#5f5f5f;--line:rgba(24,25,28,.1);--accent:#0b7a68;--soft:#f7f7f7}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Geist,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:10px;height:64px}
+header b{font-size:18px;font-weight:600}
+.mark{width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;font-size:14px;font-weight:700;line-height:26px;text-align:center}
+header a{margin-left:auto;padding:8px 0;font-size:14px;color:var(--ink-2)}
+.hero{padding-top:40px;padding-bottom:56px}
+h1{margin:0;max-width:17ch;font-size:clamp(34px,7vw,60px);font-weight:600;line-height:1.08;letter-spacing:-.03em}
+.hero p{margin:20px 0 28px;max-width:56ch;font-size:18px;color:var(--ink-2)}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;background:var(--ink);color:#fff;font-weight:500;text-decoration:none}
+.btn:hover{background:#000}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{margin:0 0 24px;font-size:26px;font-weight:600;line-height:1.2;letter-spacing:-.02em}
+h3{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+.rows{margin:0;padding:0;list-style:none}
+.rows li{display:grid;gap:6px;padding:20px 0;border-top:1px solid var(--line)}
+.rows li:first-child{padding-top:0;border-top:0}
+.rows li:last-child{padding-bottom:0}
+.rows p{margin:0}
+.rows span{color:var(--ink-2)}
+.rows small{display:inline-block;min-width:5.5em;font-size:14px;color:var(--ink-2)}
+.rows .now small{color:var(--accent);font-weight:600}
+.cards{display:grid;gap:32px}
+.card{display:block;text-decoration:none}
+.card img{display:block;width:100%;height:auto;margin-bottom:14px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+.card p{margin:4px 0 0;color:var(--ink-2)}
+.card:hover h3{text-decoration:underline;text-underline-offset:4px}
+details{border-top:1px solid var(--line)}
+details:first-of-type{border-top:0}
+summary{padding:16px 0;font-size:18px;font-weight:500;cursor:pointer}
+details p{margin:0 0 20px;max-width:68ch;color:var(--ink-2)}
+footer{padding:32px 0 48px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px}
+@media(min-width:760px){
+.w{padding:0 32px}.hero{padding-top:72px;padding-bottom:88px}section{padding:72px 0}h2{font-size:30px;margin-bottom:32px}
+.rows li{grid-template-columns:200px 1fr 1fr;gap:32px}.rows small{display:block}
+.cards{grid-template-columns:repeat(3,1fr);gap:28px}
+}

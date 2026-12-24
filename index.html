@@ -1,30 +1,33 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; frame-src 'self' blob:; object-src 'none'; form-action 'none'; base-uri 'none'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light" />
-    <title>Order Desk · 发货工作台</title>
-    <meta name="description" content="从邮件、备货、单据打印到录单号和查送达，一个人处理发货订单的工作台。网页演示，数据均为虚构。A shipping desk for one operator: mail triage, documents, tracking, AI chat. Live demo, all data invented.">
+    <title>Order Desk · Shipping workbench</title>
+    <meta name="description" content="A desk for one shipping operator: mail ranked by AI, papers prepared for the operator to check, tracking numbers written and read back. Live demo, all data invented.">
     <meta name="theme-color" content="#f5f5f3">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Order Desk">
-    <meta property="og:title" content="Order Desk · 发货工作台">
-    <meta property="og:description" content="从邮件、备货、单据打印到录单号和查送达，一个人处理发货订单的工作台。网页演示，数据均为虚构。A shipping desk for one operator: mail triage, documents, tracking, AI chat. Live demo, all data invented.">
+    <meta property="og:title" content="Order Desk · Shipping workbench">
+    <meta property="og:description" content="A desk for one shipping operator: mail ranked by AI, papers prepared for the operator to check, tracking numbers written and read back. Live demo, all data invented.">
     <meta property="og:url" content="https://1395490241lhj-code.github.io/order-desk-demo/">
     <meta property="og:image" content="https://1395490241lhj-code.github.io/order-desk-demo/og.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Order Desk overview">
-    <meta property="og:locale" content="zh_CN">
+    <meta property="og:image:alt" content="Order Desk: five orders to ship today, five things blocked">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Order Desk · 发货工作台">
-    <meta name="twitter:description" content="从邮件、备货、单据打印到录单号和查送达，一个人处理发货订单的工作台。网页演示，数据均为虚构。A shipping desk for one operator: mail triage, documents, tracking, AI chat. Live demo, all data invented.">
+    <meta name="twitter:title" content="Order Desk · Shipping workbench">
+    <meta name="twitter:description" content="A desk for one shipping operator: mail ranked by AI, papers prepared for the operator to check, tracking numbers written and read back. Live demo, all data invented.">
     <meta name="twitter:image" content="https://1395490241lhj-code.github.io/order-desk-demo/og.png">
+    <link rel="alternate" hreflang="zh" href="./zh/">
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <script src="./i18n/runtime.js"></script>
     <script src="./mock.js"></script>
-    <script type="module" crossorigin src="./assets/main-b5241809.js"></script>
+    <script type="module" crossorigin src="./assets/main-e168727a.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-172b2687.js">
     <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-b771600d.js">
     <link rel="modulepreload" crossorigin href="./assets/themeProps-b6f9bd33.js">
@@ -37,12 +40,12 @@
     <link rel="modulepreload" crossorigin href="./assets/lkMarketDocuments-49b6b74a.js">
     <link rel="modulepreload" crossorigin href="./assets/mailTriage-6b4d9063.js">
     <link rel="modulepreload" crossorigin href="./assets/lkShippingRecord-d762177f.js">
-    <link rel="modulepreload" crossorigin href="./assets/connectionErrors-7b638763.js">
-    <link rel="modulepreload" crossorigin href="./assets/mailTriageView-5a05113c.js">
-    <link rel="modulepreload" crossorigin href="./assets/mailboxSession-bd0dff64.js">
+    <link rel="modulepreload" crossorigin href="./assets/connectionErrors-aeaa9733.js">
+    <link rel="modulepreload" crossorigin href="./assets/mailTriageView-c93eea40.js">
+    <link rel="modulepreload" crossorigin href="./assets/mailboxSession-60bd768e.js">
     <link rel="modulepreload" crossorigin href="./assets/lkQueueList-62adfe4d.js">
     <link rel="modulepreload" crossorigin href="./assets/request-55c89eca.js">
-    <link rel="modulepreload" crossorigin href="./assets/mailAuto-9543cce0.js">
+    <link rel="modulepreload" crossorigin href="./assets/mailAuto-41428b7a.js">
     <link rel="modulepreload" crossorigin href="./assets/taskView-fd32ded7.js">
     <link rel="modulepreload" crossorigin href="./assets/shipPlanStore-f2998c53.js">
     <link rel="modulepreload" crossorigin href="./assets/controls-8d97fd41.js">
@@ -55,15 +58,15 @@
     <link rel="modulepreload" crossorigin href="./assets/lotFieldMemory-9997e818.js">
     <link rel="modulepreload" crossorigin href="./assets/placeLinks-2d0c45a4.js">
     <link rel="modulepreload" crossorigin href="./assets/motionPreference-6d9e66f8.js">
-    <link rel="modulepreload" crossorigin href="./assets/mailReminders-44599d94.js">
-    <link rel="modulepreload" crossorigin href="./assets/aiDefaultProvider-5da5cfd2.js">
+    <link rel="modulepreload" crossorigin href="./assets/mailReminders-1a559353.js">
+    <link rel="modulepreload" crossorigin href="./assets/aiDefaultProvider-8736a67e.js">
     <link rel="modulepreload" crossorigin href="./assets/AiProviderLine-66002a04.js">
     <link rel="modulepreload" crossorigin href="./assets/lkOutputFolder-ff3384f4.js">
     <link rel="modulepreload" crossorigin href="./assets/lkPedigreeAi-7cd2b7ee.js">
     <link rel="modulepreload" crossorigin href="./assets/docPrep-4df27101.js">
     <link rel="modulepreload" crossorigin href="./assets/aiImage-d3ec9aaf.js">
     <link rel="modulepreload" crossorigin href="./assets/ModelSwitch-17994b0d.js">
-    <link rel="modulepreload" crossorigin href="./assets/orderPdfFields-283caa6d.js">
+    <link rel="modulepreload" crossorigin href="./assets/orderPdfFields-4cc337c7.js">
     <link rel="stylesheet" crossorigin href="./assets/main-4411bd02.css">
   </head>
   <body>
@@ -71,7 +74,16 @@
   <style>
 #demo-strip{position:fixed;inset:auto 0 0 0;z-index:900;height:22px;display:flex;align-items:center;justify-content:center;gap:10px;background:#f6f0de;border-top:1px solid #e4d9b8;color:#6b5a25;font:12px/1 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
 #demo-strip button{all:unset;cursor:pointer;width:20px;height:20px;line-height:20px;text-align:center;font-size:14px}
-#demo-strip button:focus-visible{outline:2px solid #23594b;outline-offset:-2px}
+#demo-strip :is(button,a):focus-visible{outline:2px solid #23594b;outline-offset:-2px}
+#demo-strip[hidden]{display:none}
+#demo-strip>span{white-space:nowrap}
+#demo-strip a{color:inherit;text-decoration:none;padding:4px 3px}#demo-strip :is(a:hover,[aria-current]){text-decoration:underline}
+#demo-strip .ds-ai{display:none}
+body:has(:is([data-testid="nav-chat"][aria-current=page],.chat-workspace.chat-floating)) #demo-strip .ds-ai{display:inline}
+/* closed: a small tag at the right, on the page's own ground */
+#demo-strip.is-small{left:auto;right:12px;height:20px;bottom:1px;padding:0 8px;border:1px solid #e4d9b8;border-radius:10px;box-sizing:border-box}
+#demo-strip.is-small :is(.ds-all,button){display:none}
+@media(max-width:600px){#demo-strip{gap:7px}#demo-strip .ds-contact{display:none}#demo-strip.is-small{right:6px}body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip .ds-all{display:none}}
 body:has(#demo-strip){padding-bottom:22px}
 @media(min-width:861px){html body:has(#demo-strip) .app-shell.ui-v099[data-wb][data-rail] .sidebar{height:calc(100vh - 22px)!important;min-height:0!important}}
 html body:has(#demo-strip) :is(.chat-workspace:not(.chat-floating)>.chat-composer,.lk-prep>.lk-folder-bar,.lk-market-docs[data-print]>.lk-prep,.du-overdue-floating){bottom:22px!important}
@@ -83,7 +95,11 @@ html body .ohc-undated h3:not(#a){gap:12px!important;white-space:nowrap!importan
 .lk-ship-table td.lg-ship-date small:not(#a):not(#b){display:block!important;margin:0!important}
 .lk-ship-table tbody td.lg-ship-next:not(#a):not(#b){white-space:normal!important}
 .lk-ship-table .mrb,.lk-ship-table .mrb *{min-width:0!important}
-.lk-ship-table .mrb-chip.is-plain{white-space:normal!important}
+.lk-ship-table thead th:not(#a):not(#b){white-space:normal!important}
+.lk-ship-table .mrb-chip:not(#a):not(#b){white-space:normal!important}
+/* the Lots of a new order: every column inside the pane */
+.lk-lot-slim .v119-lots .lk-lot-inventory-list:not(#a):not(#b){grid-template-columns:24px max-content minmax(0,max-content) minmax(0,max-content) max-content max-content minmax(0,1fr)!important;column-gap:12px!important}
+.lk-lot-slim .v119-lots .lk-lot-stock-main>:is(span,.lk-lot-state,.lk-lot-warehouse):not(#a):not(#b){white-space:normal!important}
 .lk-ship-table [data-testid="lk-ship-market"],.lk-ship-table [data-testid="lk-ship-market"] *,.lk-ship-table [data-testid="lk-ship-tracking"],.lk-ship-table [data-testid="lk-ship-tracking"] :not(code){white-space:normal!important}
 }
 /* phone: a file's name has the whole line, its type stands under it */
@@ -98,7 +114,8 @@ html body .ohc-undated h3:not(#a){gap:12px!important;white-space:nowrap!importan
 }
 @media print{#demo-strip{display:none}}
 </style>
-<div id="demo-strip" role="note"><span>演示 · 数据均为虚构</span><button type="button" aria-label="关闭提示">×</button></div>
-<script>document.querySelector("#demo-strip button").addEventListener("click",function(){document.getElementById("demo-strip").remove();});</script>
+<!-- the words, the switch and the × come from i18n/runtime.js; × makes the strip a small tag that keeps the language switch -->
+<div id="demo-strip" role="note" data-i18n-skip hidden></div>
+<noscript><p style="max-width:34em;margin:15vh auto;padding:0 20px;font:16px/1.6 system-ui,sans-serif">This demo needs JavaScript. A page about it without any: <a href="./en/">English</a> · <a href="./zh/">中文</a></p></noscript>
   </body>
 </html>

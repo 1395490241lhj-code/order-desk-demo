@@ -273,17 +273,30 @@ function addSwitch(){
     a.addEventListener("click",function(e){a.href=url();if(l[0]===lang)e.preventDefault();else try{store.setItem(KEY,l[0]);}catch(x){}});
     box.append(a);
   });
-  strip.insertBefore(box,strip.querySelector("button"));
+  strip.append(box);
+}
+/** The strip: what this is, the page about it, the language; × leaves a small tag with the same links. */
+function fillStrip(){
+  var strip=document.getElementById("demo-strip");if(!strip||strip.firstChild)return;
+  var add=function(tag,text,to){var e=document.createElement(tag);e.textContent=text;(to||strip).append(e);return e;},say=add("span",en?"Demo":"演示");
+  add("span",en?" · all data is fictional":" · 数据均为虚构",say).className="ds-all";
+  add("span",en?" · AI answers are scripted":" · AI 回答是预先写好的",say).className="ds-ai";
+  var c=strip.getAttribute("data-contact-"+lang);
+  if(c){c=JSON.parse(c);var k=add(c.href?"a":"span",c.text);if(c.href)k.href=c.href;k.className="ds-contact";}
+  add("a",en?"About":"关于").href="./"+lang+"/";
+  addSwitch();
+  var x=add("button","×");x.type="button";x.setAttribute("aria-label",en?"Make this strip small":"收起提示");x.addEventListener("click",function(){strip.classList.add("is-small");});
+  strip.hidden=false;
 }
 var css=document.createElement("style");
-css.textContent="[data-demo-lang-switch] a{color:inherit;text-decoration:none;padding:4px 3px}[data-demo-lang-switch] a:hover{text-decoration:underline}[data-demo-lang-switch] a[aria-current]{font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:default}[data-demo-lang-switch] a:focus-visible{outline:2px solid #23594b;outline-offset:-2px}";
+css.textContent="[data-demo-lang-switch] a[aria-current]{font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:default}";
 document.head.append(css);
-document.addEventListener("DOMContentLoaded",addSwitch);
+document.addEventListener("DOMContentLoaded",fillStrip);
 
 /* ---- English mode ---- */
 // parser-blocking on purpose: the words are there before the app draws its first line
 var base=self.src.replace(/[^/]*$/,"");
-if(en){var head=document.querySelector("title");if(head){head.textContent="Order Desk · Shipping workbench";}}
+var head=document.querySelector("title");if(head&&/index|^$/.test(location.pathname.split("/").pop()))head.textContent=en?"Order Desk · Shipping workbench":"Order Desk · 发货工作台";
 if(en||audit)document.write((en?'<link rel="stylesheet" href="'+base+'en.css">':"")+'<script src="'+base+'en.js"><\/script>');
 if(en){
   // the app looks some buttons up by their Chinese label

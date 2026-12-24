@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.woff2 binary
+assets/** linguist-generated
+mock.js linguist-generated
+i18n/en.js linguist-generated
+i18n/en.css linguist-generated

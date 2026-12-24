@@ -1,16 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sample page</title><link rel="icon" href="data:,">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; frame-src 'self' blob:; object-src 'none'; form-action 'none'; base-uri 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sample page</title><link rel="icon" href="data:,">
 <style>body{margin:0;background:#f4f6f8;color:#1d2a36;font:15px/1.6 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}main{max-width:640px;margin:48px auto;background:#fff;border-radius:12px;padding:28px 32px;box-shadow:0 1px 4px #0002}h1{font-size:21px;margin:0 0 4px}p{margin:6px 0}small{color:#5c6b78}ol{padding-left:20px}li{margin:8px 0}table{border-collapse:collapse;width:100%;margin-top:14px}td,th{border-bottom:1px solid #dde3e8;padding:8px 6px;text-align:left;font-weight:400}th{color:#5c6b78}</style><script src="./i18n/runtime.js"></script>
     </head>
-<body><main id="m"></main><script>
-(function(){
-  var zh=!!window.__demoI18n&&window.__demoI18n.lang==="zh",L=function(en,cn){return zh?cn:en;},q=new URLSearchParams(location.search),m=document.getElementById("m"),day=function(n){var d=new Date();d.setDate(d.getDate()+n);return new Intl.DateTimeFormat("sv-SE").format(d);};
-  function el(tag,text,to){var e=document.createElement(tag);if(text!=null)e.textContent=text;(to||m).appendChild(e);return e;}
-  function rows(list){var t=el("table");list.forEach(function(r){var tr=el("tr",null,t);el("th",r[0],tr);el("td",r[1],tr);});}
-  if(q.has("ndc")){el("h1","NDC "+(q.get("ndc")||"sample"));el("small",L("Invented listing for the demonstration","演示用的虚构条目"));rows([[L("Product","产品"),L("Sample ingredient","示例成分")],[L("Labeler","标签商"),"Example Labeler Inc."],[L("Package","包装"),L("1 bottle, sample size","1 瓶，示例规格")],[L("Status","状态"),L("Sample entry","示例条目")]]);}
-  else if(q.get("doc")==="niosh"){el("h1",L("Sample hazardous drug list","危险药清单（示例）"));el("small",L("Invented page for the demonstration, not the public list","演示用的虚构页面，不是公开清单"));rows([["Methotrexate",L("Group 1 (sample)","第 1 组（示例）")],["Oxytocin",L("Group 2 (sample)","第 2 组（示例）")],["Ketoconazole",L("Not listed in this sample","示例清单里没有")]]);}
-  else if(q.get("doc")==="usage"){el("h1",L("Sample usage page","用量页（示例）"));el("small",L("No account is connected in this demonstration","演示里没有连接任何账号"));rows([[L("This week","本周"),L("32 % used (sample)","已用 32 %（示例）")],[L("Resets","重置日"),day(3)]]);}
-  else{var held=q.get("n")==="1000000634",c=(q.get("c")||"Carrier").replace(/[^\w ]/g,""),n=(q.get("n")||"").slice(0,40);el("h1",L("Sample tracking","物流示例")+(c?" - "+c:""));el("small",L("Invented page for the demonstration. Nothing was sent to a carrier.","演示用的虚构页面，没有向承运商发送任何内容。"));rows([[L("Number","单号"),n||L("(enter a number in the app)","（在程序里填单号）")],[L("Status","状态"),held?L("Held at customs (sample)","清关中，被扣住（示例）"):L("Delivered (sample)","已送达（示例）")]]);
-    var o=el("ol");[[held?-7:-2,L("Picked up at the sample warehouse","从示例仓库揽收")],[held?-4:-1,L("Arrived at the example sorting centre","到达示例分拣中心")],[held?-1:0,held?L("Held at customs: a clearer description of the goods is needed","海关扣住：需要更清楚的品名说明"):L("Delivered, signed by R. SAMPLE","已送达，R. SAMPLE 签收")]].forEach(function(x){el("li",day(x[0])+"  "+x[1],o);});}
-})();
-</script></body></html>
+<body><main id="m"></main><script src="./tracking.js"></script></body></html>

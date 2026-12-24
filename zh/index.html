@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order Desk · 关于这个演示</title>
+    <meta name="description" content="一个人处理发货订单的工作台：邮件由 AI 排序，单据备好供操作员检查，单号写入后再读回。在线演示，数据均为虚构。">
+    <meta name="theme-color" content="#f5f5f3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Order Desk">
+    <meta property="og:title" content="ERP、单据、邮箱，放在一张工作台上">
+    <meta property="og:description" content="一个人处理发货订单的工作台：邮件由 AI 排序，单据备好供操作员检查，单号写入后再读回。在线演示，数据均为虚构。">
+    <meta property="og:url" content="https://1395490241lhj-code.github.io/order-desk-demo/zh/">
+    <meta property="og:image" content="https://1395490241lhj-code.github.io/order-desk-demo/og-zh.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Order Desk 概览：今天五单要发，五件事卡着">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ERP、单据、邮箱，放在一张工作台上">
+    <meta name="twitter:description" content="一个人处理发货订单的工作台：邮件由 AI 排序，单据备好供操作员检查，单号写入后再读回。在线演示，数据均为虚构。">
+    <meta name="twitter:image" content="https://1395490241lhj-code.github.io/order-desk-demo/og-zh.png">
+    <link rel="alternate" hreflang="en" href="../en/">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../landing.css">
+</head>
+<body>
+<header class="w"><span class="mark" aria-hidden="true">O</span><b>Order Desk</b><a href="../en/" lang="en">English</a></header>
+<main>
+<div class="w hero"><h1>ERP、单据、邮箱，放在一张工作台上。</h1><p>Order Desk 是给发货操作员用的工作台：从客户来信到货物发出，该做什么、缺哪份文件，一眼看到；每次写入 ERP 都由人来点。它按医药发货岗位的流程做成，演示里的数据全部虚构。</p><div class="go"><a class="btn" href="../?lang=zh">打开演示</a><a href="https://github.com/1395490241lhj-code/order-desk-demo/blob/main/README.zh-CN.md">怎么做出来的</a></div></div>
+<section><div class="w"><h2>有什么不一样</h2><ul class="rows">
+<li><h3>邮件</h3><p><small>手工做</small> <span>每封信都要读，再对上是哪张订单。</span></p><p class="now"><small>在工作台上</small> 新邮件排好先后，每条请求都带原句和对应的订单。</p></li>
+<li><h3>单据</h3><p><small>手工做</small> <span>同一份订单数据，要再抄进各种表格和清单。</span></p><p class="now"><small>在工作台上</small> 单据由订单数据生成或起草；缺什么就写明缺什么，不猜。</p></li>
+<li><h3>回填 ERP</h3><p><small>手工做</small> <span>号码填进 ERP，填错了可能要到后来才发现。</span></p><p class="now"><small>在工作台上</small> 先看前后对比，只写一行，再读回来比对。</p></li>
+</ul></div></section>
+<section><div class="w"><h2>先点这三个场景</h2><div class="cards">
+<a class="card" href="../?scene=mail&amp;lang=zh"><img src="../landing/mail-zh.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>邮件变成待办清单</h3><p>每条请求带原句和订单，急的排在前面。</p></a>
+<a class="card" href="../?scene=tracking&amp;lang=zh"><img src="../landing/tracking-zh.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>稳妥地回填物流单号</h3><p>看前后对比，写入一行，再看着它读回来。</p></a>
+<a class="card" href="../?scene=papers&amp;lang=zh"><img src="../landing/papers-zh.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>一单的文件备齐</h3><p>PDF 生成并归档，证书找好，Word 表格起草好。</p></a>
+</div></div></section>
+<section><div class="w"><h2>常见问题</h2>
+<details><summary>数据会到哪里去？AI 能看到什么？</summary><p>在这个演示里，数据不会离开你的浏览器，AI 的回答也是预先写好的。在正式版里，AI 功能会把要处理的内容发给操作员设置的模型服务，大多由操作员点击后才运行。模型只提建议，没有写入 ERP 的工具。</p></details>
+<details><summary>演示连着 ERP 吗？</summary><p>没有。演示在页面里模拟 ERP。</p></details>
+<details><summary>正式版在哪里运行？</summary><p>在操作员的 Windows 电脑上。工作台的服务默认只在本机监听，页面在浏览器里打开。</p></details>
+<details><summary>这个演示是什么，不是什么？</summary><p>页面就是应用 0.223.0 版自己的页面，名称、文字和数据都换过。回答它们的是页面内的模拟服务，没有连接任何 ERP、邮箱、承运商或 AI 服务。所以它展示的是工作怎么流转，不是真实系统会怎样回应。</p></details>
+<details><summary>演示的是什么工作？</summary><p>医药发货岗位的工作，包括它的单据、步骤和规则。应用读取几个系统，把工作准备好，决定留给人。</p></details>
+<details><summary>可以看源码吗？</summary><p>应用的源码不公开。仓库里是构建好的演示，其中把中文页面变成英文的那个脚本可以直接阅读。</p></details>
+</div></section>
+<section><div class="w go"><a class="btn" href="../?lang=zh">打开演示</a></div></section>
+</main>
+<footer><div class="w"><span>Order Desk 演示，名称和数据全部虚构。</span><a href="https://github.com/1395490241lhj-code/order-desk-demo">代码仓库</a><a href="../licenses/THIRD-PARTY.txt">第三方许可</a></div></footer>
+</body>
+</html>

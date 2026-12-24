@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order Desk · About the demo</title>
+    <meta name="description" content="A desk for one shipping operator: mail ranked by AI, papers prepared for the operator to check, tracking numbers written and read back. Live demo, all data invented.">
+    <meta name="theme-color" content="#f5f5f3">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Order Desk">
+    <meta property="og:title" content="Your ERP, your documents and your mailbox, on one desk">
+    <meta property="og:description" content="A desk for one shipping operator: mail ranked by AI, papers prepared for the operator to check, tracking numbers written and read back. Live demo, all data invented.">
+    <meta property="og:url" content="https://1395490241lhj-code.github.io/order-desk-demo/en/">
+    <meta property="og:image" content="https://1395490241lhj-code.github.io/order-desk-demo/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Order Desk: five orders to ship today, five things blocked">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Your ERP, your documents and your mailbox, on one desk">
+    <meta name="twitter:description" content="A desk for one shipping operator: mail ranked by AI, papers prepared for the operator to check, tracking numbers written and read back. Live demo, all data invented.">
+    <meta name="twitter:image" content="https://1395490241lhj-code.github.io/order-desk-demo/og.png">
+    <link rel="alternate" hreflang="zh" href="../zh/">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../landing.css">
+</head>
+<body>
+<header class="w"><span class="mark" aria-hidden="true">O</span><b>Order Desk</b><a href="../zh/" lang="zh">中文</a></header>
+<main>
+<div class="w hero"><h1>Your ERP, your documents and your mailbox, on one desk.</h1><p>Order Desk is a workbench for the person who turns customer mail into shipped orders. It shows what is due, prepares the papers and leaves every write to the ERP to a click. It follows the work of a pharma shipping desk. All data in the demo is invented.</p><div class="go"><a class="btn" href="../?lang=en">Open the demo</a><a href="https://github.com/1395490241lhj-code/order-desk-demo#readme">How it was built</a></div></div>
+<section><div class="w"><h2>What changes</h2><ul class="rows">
+<li><h3>Mail</h3><p><small>By hand</small> <span>Each mail has to be read and matched to its order.</span></p><p class="now"><small>On one desk</small> New mail is ranked. Each request is shown with its own sentence and its order.</p></li>
+<li><h3>Papers</h3><p><small>By hand</small> <span>The same order data has to be typed again into forms and lists.</span></p><p class="now"><small>On one desk</small> Papers are made or drafted from the order. What is missing is named, not guessed.</p></li>
+<li><h3>Write-back</h3><p><small>By hand</small> <span>A number is typed into the ERP, and a slip may only show up later.</span></p><p class="now"><small>On one desk</small> One row is written after a before / after view, then read back and compared.</p></li>
+</ul></div></section>
+<section><div class="w"><h2>Three scenes to click through</h2><div class="cards">
+<a class="card" href="../?scene=mail&amp;lang=en"><img src="../landing/mail-en.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>Mail becomes a to-do list</h3><p>Requests with their quotes and orders, most urgent first.</p></a>
+<a class="card" href="../?scene=tracking&amp;lang=en"><img src="../landing/tracking-en.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>A tracking number, written safely</h3><p>See before and after, write one row, watch it being read back.</p></a>
+<a class="card" href="../?scene=papers&amp;lang=en"><img src="../landing/papers-en.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>A complete set of papers</h3><p>PDFs made and filed, certificates found, a Word form drafted.</p></a>
+</div></div></section>
+<section><div class="w"><h2>Questions</h2>
+<details><summary>Where does the data go, and what does the AI see?</summary><p>In this demo nothing leaves your browser, and the AI answers are scripted. In the full app, the AI features send the content they work on to the model provider the operator has configured. Most runs start with the operator’s click. A model only proposes and has no tool that writes to the ERP.</p></details>
+<details><summary>Is the demo connected to an ERP?</summary><p>No. The demo simulates the ERP in the page.</p></details>
+<details><summary>Where does the full app run?</summary><p>On the operator’s Windows PC. The workbench server listens on the local machine by default, and the pages open in the browser.</p></details>
+<details><summary>What is the demo, and what is it not?</summary><p>The pages are the app’s own, at version 0.223.0, with names, texts and data replaced. A mock server inside the page answers them. No ERP, mailbox, carrier or AI service is connected, so it shows how the work flows, not how a real system would answer.</p></details>
+<details><summary>Which work does the demo show?</summary><p>That of a pharma shipping desk: its papers, steps and rules. The app reads several systems, prepares the work and leaves the decision to a person.</p></details>
+<details><summary>Is the source available?</summary><p>The app’s source is not published. The repository holds the built demo, and the script that turns its Chinese pages into English is there to read.</p></details>
+</div></section>
+<section><div class="w go"><a class="btn" href="../?lang=en">Open the demo</a></div></section>
+</main>
+<footer><div class="w"><span>Order Desk demo. All names and data are invented.</span><a href="https://github.com/1395490241lhj-code/order-desk-demo">Repository</a><a href="../licenses/THIRD-PARTY.txt">Third-party licences</a></div></footer>
+</body>
+</html>
