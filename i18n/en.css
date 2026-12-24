@@ -1,0 +1,18 @@
+html[data-demo-lang="en"] body .app-shell.ui-v099[data-wb="v2"] .ov176 .ov-wd{grid-template-columns:72px minmax(0,1fr)}
+@media(max-width:860px){html[data-demo-lang="en"] body .app-shell.ui-v099[data-wb="v2"] .sidebar .nav-item .nav-label{font-size:12px;line-height:1.15;white-space:normal!important;text-align:center;max-width:100%}}
+html[data-demo-lang="en"] body .app-shell.ui-v099[data-wb="v2"] .rail-mail{white-space:nowrap}
+html[data-demo-lang="en"] body .app-shell.ui-v099[data-wb="v2"] .sidebar .nav-item[data-testid="nav-record"] .nav-label{letter-spacing:-.025em;margin-right:-7px}
+@media(min-width:861px){html[data-demo-lang="en"] body .app-shell.ui-v099[data-wb="v2"] .tri-list .tri-row{grid-template-columns:70px minmax(0,1fr) auto}}
+html[data-demo-lang="en"] body .app-shell.ui-v099[data-wb="v2"] .sidebar .nav-item[data-testid="nav-record"]:has(b) .nav-label{font-size:13px;letter-spacing:-.045em;margin-right:-9px}
+html[data-demo-lang="en"] body .app-shell .lk-ship-table .lg-ship-cat{white-space:normal!important}
+@media(min-width:861px){html[data-demo-lang="en"] body .app-shell .chat-workspace .cb-orders li{grid-template-columns:minmax(104px,auto) minmax(150px,1.6fr) minmax(64px,.7fr) minmax(104px,1fr) minmax(92px,1fr) auto!important}}
+html[data-demo-lang="en"] [style*="OrderHub 发货行"]{--lk-col-1:"OrderHub ship lines"!important}
+html[data-demo-lang="en"] [style*="OrderHub 发票记录"]{--lk-col-2:"OrderHub invoice records"!important}
+html[data-demo-lang="en"] [style*='--lk-col-1: "订单"']{--lk-col-1:"Order"!important}
+@media(max-width:760px){html[data-demo-lang="en"] body .app-shell.ui-v099:is(.rd-glass,.ui-v099)[data-wb="v2"] .tri-row{grid-template-columns:52px minmax(0,1fr)}}
+@container (width<=767px){html[data-demo-lang="en"] body .app-shell.ui-v099[data-wb=v2] .lg-ship.lk-ship-table-wrap:not(.lg-ship-cards) .lk-ship-table.lk-ship-table>tbody>tr[data-testid=lk-ship-row]>.lg-ship-date:before{content:"Ship date ";}}
+@container pedigree (width<=660px){html[data-demo-lang="en"] .app-shell.ui-v099[data-wb=v2] .lk-v100-orders .lk-market-docs:not([data-print]) .lk-pedigree-assist .lk-assist-row:not(.lk-assist-headrow)>.lk-assist-token:before{content:"Placeholder" / "";}}
+@container pedigree (width<=660px){html[data-demo-lang="en"] .app-shell.ui-v099[data-wb=v2] .lk-v100-orders .lk-market-docs:not([data-print]) .lk-pedigree-assist .lk-assist-row:not(.lk-assist-headrow)>span:nth-child(4):before{content:"Status" / "";}}
+html[data-demo-lang="en"] body .app-shell.ui-v099:is(.rd-glass,.ui-v099)[data-wb=v2] .settings-grid button[data-zh-aria-label=刷新]{box-sizing:border-box;justify-content:center;align-items:center;width:32px;height:32px;min-height:32px;padding:0;display:inline-flex;}
+html[data-demo-lang="en"] .app-shell.ui-v099[data-wb=v2] .settings-grid button[data-zh-aria-label=刷新] svg{flex:none;width:18px;height:18px;}
+html[data-demo-lang="en"] .app-shell.ui-v099[data-wb=v2] .settings-grid button[data-zh-aria-label=刷新] svg{width:24px;height:24px;}

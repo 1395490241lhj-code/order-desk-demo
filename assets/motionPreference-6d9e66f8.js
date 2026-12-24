@@ -1,0 +1,1 @@
+var e=()=>globalThis.matchMedia?.(`(prefers-reduced-motion: reduce)`).matches===!0,t=()=>e()?`instant`:`smooth`;export{t as n,e as t};
