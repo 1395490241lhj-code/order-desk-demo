@@ -29,8 +29,8 @@
 <body>
 <header class="w"><span class="mark" aria-hidden="true">O</span><b>Order Desk</b><a href="../en/" lang="en">English</a></header>
 <main>
-<div class="w hero"><h1>ERP、单据、邮箱，放在一张工作台上。</h1><p>Order Desk 是给发货操作员用的工作台：从客户来信到货物发出，该做什么、缺哪份文件，一眼看到；每次写入 ERP 都由人来点。它按医药发货岗位的流程做成，演示里的数据全部虚构。</p><div class="go"><a class="btn" href="../?lang=zh">打开演示</a><a href="https://github.com/1395490241lhj-code/order-desk-demo/blob/main/README.zh-CN.md">怎么做出来的</a></div></div>
-<section><div class="w"><h2>有什么不一样</h2><ul class="rows">
+<div class="w hero"><h1>ERP、单据、邮箱，放在一张工作台上。</h1><p>Order Desk 是给发货操作员用的工作台：从客户来信到货物发出，该做什么、缺哪份文件，一眼看到；每次写入 ERP 都由人来点。它按医药发货岗位的流程做成，演示里的数据全部虚构。</p><div class="go"><a class="btn" href="../?lang=zh">打开演示</a><a href="https://github.com/1395490241lhj-code/order-desk-demo/blob/main/README.zh-CN.md">怎么做出来的</a><a href="mailto:gorgeous331@outlook.com">gorgeous331@outlook.com</a></div></div>
+<section><div class="w"><h2>有什么不一样</h2><p class="use">正式版已在它的发货岗位上日常使用。据作者估算，手动编辑文件的时间减少约 80%。</p><ul class="rows">
 <li><h3>邮件</h3><p><small>手工做</small> <span>每封信都要读，再对上是哪张订单。</span></p><p class="now"><small>在工作台上</small> 新邮件排好先后，每条请求都带原句和对应的订单。</p></li>
 <li><h3>单据</h3><p><small>手工做</small> <span>同一份订单数据，要再抄进各种表格和清单。</span></p><p class="now"><small>在工作台上</small> 单据由订单数据生成或起草；缺什么就写明缺什么，不猜。</p></li>
 <li><h3>回填 ERP</h3><p><small>手工做</small> <span>号码填进 ERP，填错了可能要到后来才发现。</span></p><p class="now"><small>在工作台上</small> 先看前后对比，只写一行，再读回来比对。</p></li>
@@ -40,6 +40,12 @@
 <a class="card" href="../?scene=tracking&amp;lang=zh"><img src="../landing/tracking-zh.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>稳妥地回填物流单号</h3><p>看前后对比，写入一行，再看着它读回来。</p></a>
 <a class="card" href="../?scene=papers&amp;lang=zh"><img src="../landing/papers-zh.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>一单的文件备齐</h3><p>PDF 生成并归档，证书找好，Word 表格起草好。</p></a>
 </div></div></section>
+<section><div class="w"><h2>定制一套要做什么</h2><p class="use">同样的做法也可以用在别的流程上，大致分四步。</p><ol class="steps">
+<li><h3><i>1</i>看清流程</h3><p>这份工作用到哪些系统、单据和邮件，容易在哪里出错。</p></li>
+<li><h3><i>2</i>用虚构数据做原型</h3><p>先把真实步骤点一遍，这时还不连接任何系统。</p></li>
+<li><h3><i>3</i>接入系统，先只读</h3><p>一次接一个来源，只读这份工作需要的内容。</p></li>
+<li><h3><i>4</i>再加写入和 AI</h3><p>每次写入先给人看，确认后才写，写完读回。如果用 AI，它只提建议，能看到什么要事先商定。</p></li>
+</ol><p class="ask">想聊聊你自己的流程，请写信到 <a href="mailto:gorgeous331@outlook.com">gorgeous331@outlook.com</a>。</p></div></section>
 <section><div class="w"><h2>常见问题</h2>
 <details><summary>数据会到哪里去？AI 能看到什么？</summary><p>在这个演示里，数据不会离开你的浏览器，AI 的回答也是预先写好的。在正式版里，AI 功能会把要处理的内容发给操作员设置的模型服务，大多由操作员点击后才运行。模型只提建议，没有写入 ERP 的工具。</p></details>
 <details><summary>演示连着 ERP 吗？</summary><p>没有。演示在页面里模拟 ERP。</p></details>
@@ -48,7 +54,7 @@
 <details><summary>演示的是什么工作？</summary><p>医药发货岗位的工作，包括它的单据、步骤和规则。应用读取几个系统，把工作准备好，决定留给人。</p></details>
 <details><summary>可以看源码吗？</summary><p>应用的源码不公开。仓库里是构建好的演示，其中把中文页面变成英文的那个脚本可以直接阅读。</p></details>
 </div></section>
-<section><div class="w go"><a class="btn" href="../?lang=zh">打开演示</a></div></section>
+<section id="contact"><div class="w"><h2>联系</h2><p class="use">想了解这个演示，或者想聊聊你自己的流程，请发邮件。</p><div class="go"><b class="mail"><a href="mailto:gorgeous331@outlook.com">gorgeous331@outlook.com</a></b><a href="../?lang=zh">打开演示</a></div></div></section>
 </main>
 <footer><div class="w"><span>Order Desk 演示，名称和数据全部虚构。</span><a href="https://github.com/1395490241lhj-code/order-desk-demo">代码仓库</a><a href="../licenses/THIRD-PARTY.txt">第三方许可</a></div></footer>
 </body>

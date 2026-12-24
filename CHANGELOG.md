@@ -10,6 +10,7 @@ Newest first. Each entry is a finished build of the demo; the numbers are the ve
 - AI chat: refuses orders to break its rules, explains what is blocked and why, and answers questions about a customer.
 - The demo's clock starts at the same time of day for everyone, so no layout depends on the hour. The papers scene opens on the list of papers. No column of the Tracking and Lot tables is cut in a narrower window.
 - README split into English and Chinese.
+- A contact address, a line on daily use, and a short section on custom builds.
 
 ## 0.223
 

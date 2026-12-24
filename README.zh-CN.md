@@ -2,13 +2,13 @@
 
 [English](README.md) · **中文**
 
-一个桌面工作台，帮医药分销发货岗位的一名操作员处理订单的发货文件：从客户来信，一直到送达日期。
+一个桌面工作台，帮医药分销发货岗位的一名操作员处理订单的发货文件：从客户来信，一直到送达日期。正式版已在它的发货岗位上日常使用；据作者估算，手动编辑文件的时间减少约 80%。
 
 ### [▶ 打开在线演示](https://1395490241lhj-code.github.io/order-desk-demo/?lang=zh) · [English demo](https://1395490241lhj-code.github.io/order-desk-demo/?lang=en) · [关于这个演示](https://1395490241lhj-code.github.io/order-desk-demo/zh/)
 
 不用注册，也不用安装。**全部数据都是虚构的。** 手机上能用；电脑窗口宽 1280 像素以上效果最好。
 
-<!-- OWNER: contact -->
+**联系：** [gorgeous331@outlook.com](mailto:gorgeous331@outlook.com)
 
 ![概览页：今天要发的订单、卡着的事、接下来六天](media/hero-zh.png)
 

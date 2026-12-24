@@ -275,7 +275,7 @@ function addSwitch(){
   });
   strip.append(box);
 }
-/** The strip: what this is, the page about it, the language; × leaves a small tag with the same links. */
+/** The strip: what this is, the page about it, the language; × leaves a small tag with the last two. */
 function fillStrip(){
   var strip=document.getElementById("demo-strip");if(!strip||strip.firstChild)return;
   var add=function(tag,text,to){var e=document.createElement(tag);e.textContent=text;(to||strip).append(e);return e;},say=add("span",en?"Demo":"演示");

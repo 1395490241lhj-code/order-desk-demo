@@ -2,13 +2,13 @@
 
 **English** · [中文](README.zh-CN.md)
 
-A desktop workbench that takes one operator at a pharma distribution shipping desk through the paperwork of an order, from the customer's mail to the delivery date.
+A desktop workbench that takes one operator at a pharma distribution shipping desk through the paperwork of an order, from the customer's mail to the delivery date. The full app is in daily use at its shipping desk and has cut the time spent manually editing shipping documents by about 80%, by the author's estimate.
 
 ### [▶ Open the live demo](https://1395490241lhj-code.github.io/order-desk-demo/?lang=en) · [中文演示](https://1395490241lhj-code.github.io/order-desk-demo/?lang=zh) · [About the demo](https://1395490241lhj-code.github.io/order-desk-demo/en/)
 
 No sign-up, nothing to install. **All data is fictional.** It works on a phone; a desktop window at least 1280 px wide shows it best.
 
-<!-- OWNER: contact -->
+**Contact:** [gorgeous331@outlook.com](mailto:gorgeous331@outlook.com)
 
 ![Overview page: orders to ship today, what is blocked, and the next six days](media/hero.png)
 

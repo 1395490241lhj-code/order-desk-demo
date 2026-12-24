@@ -82,8 +82,9 @@
 body:has(:is([data-testid="nav-chat"][aria-current=page],.chat-workspace.chat-floating)) #demo-strip .ds-ai{display:inline}
 /* closed: a small tag at the right, on the page's own ground */
 #demo-strip.is-small{left:auto;right:12px;height:20px;bottom:1px;padding:0 8px;border:1px solid #e4d9b8;border-radius:10px;box-sizing:border-box}
-#demo-strip.is-small :is(.ds-all,button){display:none}
-@media(max-width:600px){#demo-strip{gap:7px}#demo-strip .ds-contact{display:none}#demo-strip.is-small{right:6px}body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip .ds-all{display:none}}
+#demo-strip.is-small :is(.ds-all,.ds-contact,button){display:none}
+@media(max-width:760px){#demo-strip .ds-contact{display:none}}
+@media(max-width:600px){#demo-strip{gap:7px}#demo-strip.is-small{right:6px}body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip .ds-all{display:none}}
 body:has(#demo-strip){padding-bottom:22px}
 @media(min-width:861px){html body:has(#demo-strip) .app-shell.ui-v099[data-wb][data-rail] .sidebar{height:calc(100vh - 22px)!important;min-height:0!important}}
 html body:has(#demo-strip) :is(.chat-workspace:not(.chat-floating)>.chat-composer,.lk-prep>.lk-folder-bar,.lk-market-docs[data-print]>.lk-prep,.du-overdue-floating){bottom:22px!important}
@@ -115,7 +116,7 @@ html body .ohc-undated h3:not(#a){gap:12px!important;white-space:nowrap!importan
 @media print{#demo-strip{display:none}}
 </style>
 <!-- the words, the switch and the × come from i18n/runtime.js; × makes the strip a small tag that keeps the language switch -->
-<div id="demo-strip" role="note" data-i18n-skip hidden></div>
+<div id="demo-strip" data-contact-en='{"text":"gorgeous331@outlook.com","href":"mailto:gorgeous331@outlook.com"}' data-contact-zh='{"text":"gorgeous331@outlook.com","href":"mailto:gorgeous331@outlook.com"}' role="note" data-i18n-skip hidden></div>
 <noscript><p style="max-width:34em;margin:15vh auto;padding:0 20px;font:16px/1.6 system-ui,sans-serif">This demo needs JavaScript. A page about it without any: <a href="./en/">English</a> · <a href="./zh/">中文</a></p></noscript>
   </body>
 </html>
