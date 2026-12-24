@@ -29,17 +29,18 @@
 <body>
 <header class="w"><span class="mark" aria-hidden="true">O</span><b>Order Desk</b><a href="../zh/" lang="zh">中文</a></header>
 <main>
-<div class="w hero"><h1>Your ERP, your documents and your mailbox, on one desk.</h1><p>Order Desk is a workbench for the person who turns customer mail into shipped orders. It shows what is due, prepares the papers and leaves every write to the ERP to a click. It follows the work of a pharma shipping desk. All data in the demo is invented.</p><div class="go"><a class="btn" href="../?lang=en">Open the demo</a><a href="https://github.com/1395490241lhj-code/order-desk-demo#readme">How it was built</a><a href="mailto:gorgeous331@outlook.com">gorgeous331@outlook.com</a></div></div>
-<section><div class="w"><h2>What changes</h2><p class="use">The full app is in daily use at its shipping desk. It has cut the time spent manually editing shipping documents by about 80%, by the author’s estimate.</p><ul class="rows">
-<li><h3>Mail</h3><p><small>By hand</small> <span>Each mail has to be read and matched to its order.</span></p><p class="now"><small>On one desk</small> New mail is ranked. Each request is shown with its own sentence and its order.</p></li>
-<li><h3>Papers</h3><p><small>By hand</small> <span>The same order data has to be typed again into forms and lists.</span></p><p class="now"><small>On one desk</small> Papers are made or drafted from the order. What is missing is named, not guessed.</p></li>
-<li><h3>Write-back</h3><p><small>By hand</small> <span>A number is typed into the ERP, and a slip may only show up later.</span></p><p class="now"><small>On one desk</small> One row is written after a before / after view, then read back and compared.</p></li>
-</ul></div></section>
+<div class="w hero"><h1>Your ERP, your documents and your mailbox, on one desk.</h1><p>Order Desk is a workbench for the person who turns customer mail into shipped orders. It shows what is due, prepares the papers and leaves every write to the ERP to a click. It follows the work of a pharma shipping desk. All data in the demo is invented.</p><div class="go"><a class="btn" href="../?tour=1&amp;lang=en">Follow one order (2 min)</a><a class="btn alt" href="../?lang=en">Open the demo</a><a href="https://github.com/1395490241lhj-code/order-desk-demo#readme">How it was built</a><a href="mailto:gorgeous331@outlook.com">gorgeous331@outlook.com</a></div>
+<a class="shot" href="../?lang=en"><picture><source media="(max-width:759px)" srcset="../landing/hero-phone-en.webp" width="780" height="880"><img src="../landing/hero-en.webp" width="1600" height="1000" alt="The overview page of the demo: what ships today and what is blocked" fetchpriority="high" decoding="async"></picture></a></div>
 <section><div class="w"><h2>Three scenes to click through</h2><div class="cards">
 <a class="card" href="../?scene=mail&amp;lang=en"><img src="../landing/mail-en.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>Mail becomes a to-do list</h3><p>Requests with their quotes and orders, most urgent first.</p></a>
 <a class="card" href="../?scene=tracking&amp;lang=en"><img src="../landing/tracking-en.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>A tracking number, written safely</h3><p>See before and after, write one row, watch it being read back.</p></a>
 <a class="card" href="../?scene=papers&amp;lang=en"><img src="../landing/papers-en.png" width="1080" height="675" alt="" loading="lazy" decoding="async"><h3>A complete set of papers</h3><p>PDFs made and filed, certificates found, a Word form drafted.</p></a>
 </div></div></section>
+<section><div class="w"><h2>What changes</h2><p class="use">The full app is in daily use at its shipping desk. It has cut the time spent manually editing shipping documents by about 80%, by the author’s estimate.</p><ul class="rows">
+<li><h3>Pedigree</h3><p><small>By hand</small> <span>About 3 minutes each to fill in.</span></p><p class="now"><small>With Order Desk</small> Generated in under 30 seconds.</p></li>
+<li><h3>Shipping e-mail</h3><p><small>By hand</small> <span>2–3 minutes each to type.</span></p><p class="now"><small>With Order Desk</small> Drafted at once.</p></li>
+<li><h3>COA and SDS</h3><p><small>By hand</small> <span>Searched for on a shared drive.</span></p><p class="now"><small>With Order Desk</small> Found automatically. When a file is not found, the app says what is missing.</p></li>
+</ul><p class="note">By the author’s estimate. The times are for producing the draft or file; the operator still checks each one.</p></div></section>
 <section><div class="w"><h2>What a custom build involves</h2><p class="use">The same approach can be tried on another process. Roughly, it takes four steps.</p><ol class="steps">
 <li><h3><i>1</i>Look at the work</h3><p>Which systems, papers and mails one job touches, and where mistakes happen.</p></li>
 <li><h3><i>2</i>Prototype on invented data</h3><p>The steps can be clicked through before any system is connected.</p></li>
@@ -52,7 +53,7 @@
 <details><summary>Where does the full app run?</summary><p>On the operator’s Windows PC. The workbench server listens on the local machine by default, and the pages open in the browser.</p></details>
 <details><summary>What is the demo, and what is it not?</summary><p>The pages are the app’s own, at version 0.223.0, with names, texts and data replaced. A mock server inside the page answers them. No ERP, mailbox, carrier or AI service is connected, so it shows how the work flows, not how a real system would answer.</p></details>
 <details><summary>Which work does the demo show?</summary><p>That of a pharma shipping desk: its papers, steps and rules. The app reads several systems, prepares the work and leaves the decision to a person.</p></details>
-<details><summary>Is the source available?</summary><p>The app’s source is not published. The repository holds the built demo, and the script that turns its Chinese pages into English is there to read.</p></details>
+<details><summary>Is the source available?</summary><p>The app’s source is not published. The repository holds the built demo. Two of its scripts are there to read, as written: tour.js, the guide, and i18n/runtime.js, which turns the Chinese pages into English.</p></details>
 </div></section>
 <section id="contact"><div class="w"><h2>Get in touch</h2><p class="use">Questions about the demo, or about a process of your own? Send an e-mail.</p><div class="go"><b class="mail"><a href="mailto:gorgeous331@outlook.com">gorgeous331@outlook.com</a></b><a href="../?lang=en">Open the demo</a></div></div></section>
 </main>

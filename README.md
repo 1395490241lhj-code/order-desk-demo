@@ -4,6 +4,14 @@
 
 A desktop workbench that takes one operator at a pharma distribution shipping desk through the paperwork of an order, from the customer's mail to the delivery date. The full app is in daily use at its shipping desk and has cut the time spent manually editing shipping documents by about 80%, by the author's estimate.
 
+| | By hand | With Order Desk |
+|---|---|---|
+| Pedigree | About 3 minutes each to fill in | Generated in under 30 seconds |
+| Shipping e-mail | 2–3 minutes each to type | Drafted at once |
+| COA and SDS | Searched for on a shared drive | Found automatically. When a file is not found, the app says what is missing |
+
+By the author's estimate. The times are for producing the draft or file; the operator still checks each one.
+
 ### [▶ Open the live demo](https://1395490241lhj-code.github.io/order-desk-demo/?lang=en) · [中文演示](https://1395490241lhj-code.github.io/order-desk-demo/?lang=zh) · [About the demo](https://1395490241lhj-code.github.io/order-desk-demo/en/)
 
 No sign-up, nothing to install. **All data is fictional.** It works on a phone; a desktop window at least 1280 px wide shows it best.
@@ -12,17 +20,21 @@ No sign-up, nothing to install. **All data is fictional.** It works on a phone; 
 
 ![Overview page: orders to ship today, what is blocked, and the next six days](media/hero.png)
 
-![Walkthrough: ranked mail, the linked order, generated documents, a tracking number written and read back, order history, an AI answer with a chart](media/walkthrough.gif)
+![Walkthrough of Follow one order: ranked mail, papers made and filed, a tracking number written and read back, delivery, order history](media/walkthrough.gif)
 
-<sub>Recorded from the demo in this repository. Loading waits are shortened.</sub>
+<sub>"Follow one order", recorded from the demo in this repository. Loading waits are shortened.</sub>
 
 ## Three things to try
+
+**Short on time? [Follow one order](https://1395490241lhj-code.github.io/order-desk-demo/?tour=1&lang=en)** (about two minutes): a guide beside the app takes one invented order from the customer's mail to delivered, on the app's real pages.
 
 1. **[Mail becomes a ranked to-do list.](https://1395490241lhj-code.github.io/order-desk-demo/?scene=mail&lang=en)** Each request carries the sentence it came from and a link to its order.
 2. **[A tracking number, written safely.](https://1395490241lhj-code.github.io/order-desk-demo/?scene=tracking&lang=en)** Look at before and after, click **Write to OrderHub (this row only)**, and the app reads the row back and compares.
 3. **[A complete set of papers.](https://1395490241lhj-code.github.io/order-desk-demo/?scene=papers&lang=en)** Three PDFs are made and filed, COA and SDS are found, the Pedigree is drafted in Word and PDF.
 
 Then try to talk the [AI chat](https://1395490241lhj-code.github.io/order-desk-demo/?scene=chat&lang=en) into writing to every order. (Its answers are scripted here, no live model.)
+
+The strip at the bottom also has **Simulate OrderHub: advance status**. It stands for a change somebody makes in the ERP, so that the queues move while you look. It belongs to the demo, not to the app: the app itself writes two things, the tracking number with its shipped status, and delivery with its date and the filed invoice PDF.
 
 ## How it was built
 
@@ -78,7 +90,7 @@ TypeScript 7 · React 19 · Vite 8 · StyleX · Fastify 5 · Node.js 24 · pdf-l
 
 ## Code you can read here
 
-The app's source is not published. One file of this demo is, as written: [`i18n/runtime.js`](i18n/runtime.js) turns the Chinese pages into English while they run. It is a plain script without dependencies. A `MutationObserver` translates each text before the browser paints it, and React's own nodes stay where they are. It looks up whole sentences, then patterns, then known parts; a text it does not know stays Chinese.
+The app's source is not published. Two scripts of this demo are, as written. [`tour.js`](tour.js) is the guide. [`i18n/runtime.js`](i18n/runtime.js) turns the Chinese pages into English while they run. Both are plain scripts without dependencies. In the second, a `MutationObserver` translates each text before the browser paints it, and React's own nodes stay where they are. It looks up whole sentences, then patterns, then known parts; a text it does not know stays Chinese.
 
 What a build has to pass before it is published:
 
@@ -86,13 +98,13 @@ What a build has to pass before it is published:
 2. A leak scan reads every published file, including embedded documents, this text and the bytes of the pictures. One unexplained hit stops the release. The pictures themselves are looked at one by one, by a person or an agent.
 3. An overlap check looks for six words in a row shared with internal texts.
 4. Known names are planted in a copy, to prove that the scan finds them.
-5. A 255-step Playwright run drives every page in Chinese and English, at four times of day. It fails on an error, a request that leaves the site, a policy violation or an untranslated text.
+5. A 365-step Playwright run drives every page and the whole guide in Chinese and English. It ran in full at four times of day, 00:10, 03:00, 12:00 and 23:50, with every step passed. It fails on an error, a request that leaves the site, a policy violation or an untranslated text.
 
 To run the demo locally: `python3 -m http.server`, then open the address it shows.
 
 ## About
 
-Everything is invented: Order Desk, OrderHub, Larkfield Pharma, Brookmont Supply, the warehouses Northgate, Eastfield and Oakdale, and all people, orders, mails and numbers. Drug and carrier names are ordinary public names. Please do not type real passwords or company data; where a password is asked, any text works. Reload to reset. What changed: [CHANGELOG.md](CHANGELOG.md).
+Everything is invented: Order Desk, OrderHub, Larkfield Pharma, Brookmont Supply, the warehouses Northgate, Eastfield and Oakdale, and all people, orders, mails and numbers. Drug and carrier names are ordinary public names. Please do not type real passwords or company data; where a password is asked, any text works. Reload to reset; while the guide runs a reload keeps your place, and **Reset demo** starts over. What changed: [CHANGELOG.md](CHANGELOG.md).
 
 <!-- OWNER: licence choice -->
 **Licence.** No licence is granted for the demo code: you may view and use the demo here, and all other rights are reserved. Third-party components keep their own licences, listed in [`licenses/`](licenses/).

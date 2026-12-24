@@ -283,9 +283,9 @@ function fillStrip(){
   add("span",en?" · AI answers are scripted":" · AI 回答是预先写好的",say).className="ds-ai";
   var c=strip.getAttribute("data-contact-"+lang);
   if(c){c=JSON.parse(c);var k=add(c.href?"a":"span",c.text);if(c.href)k.href=c.href;k.className="ds-contact";}
-  add("a",en?"About":"关于").href="./"+lang+"/";
+  var about=add("a",en?"About":"关于");about.href="./"+lang+"/";about.className="ds-about";
   addSwitch();
-  var x=add("button","×");x.type="button";x.setAttribute("aria-label",en?"Make this strip small":"收起提示");x.addEventListener("click",function(){strip.classList.add("is-small");});
+  var x=add("button","×");x.type="button";x.className="ds-x";x.setAttribute("aria-label",en?"Make this strip small":"收起提示");x.addEventListener("click",function(){strip.classList.add("is-small");});
   strip.hidden=false;
 }
 var css=document.createElement("style");

@@ -1,0 +1,45 @@
+/* The demo's own guide and ERP panel: cream and amber like the strip, never the app's look. */
+#demo-strip .ds-do{width:auto;height:18px;line-height:18px;padding:0 8px;border:1px solid #c9b57c;border-radius:9px;background:#fffaf0;font-size:12px;white-space:nowrap}
+#demo-strip .ds-do:hover{background:#fff}
+#demo-strip .ds-tour{background:#8a5a00;border-color:#8a5a00;color:#fff}#demo-strip .ds-tour:hover{background:#6f4800}
+#demo-strip .ds-do .s{display:none}
+#demo-strip.is-small .ds-do{display:none}
+#demo-strip .ds-more{display:none;width:28px;font-size:16px;font-weight:700}
+#demo-more{position:fixed;right:8px;bottom:26px;z-index:903;display:grid;min-width:210px;padding:4px;border:1px solid #c9b57c;border-radius:10px;background:#fffaf0;color:#3f3310;box-shadow:0 8px 28px rgba(70,50,0,.22);font:14px/20px system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+#demo-more[hidden]{display:none}
+#demo-more :is(button,a){all:unset;box-sizing:border-box;cursor:pointer;padding:12px;border-radius:7px}
+#demo-more :is(button,a):hover{background:#f6ecd0}#demo-more :is(button,a):focus-visible{outline:2px solid #23594b;outline-offset:-2px}
+@media(max-width:980px){#demo-strip .ds-contact{display:none}}
+@media(max-width:1180px){body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip .ds-contact{display:none}}
+@media(max-width:720px){#demo-strip .ds-do .l{display:none}#demo-strip .ds-do .s{display:inline}}
+@media(max-width:600px){#demo-strip .ds-do{padding:0 6px}#demo-strip .ds-all{display:none}}
+#demo-panel{position:fixed;right:16px;bottom:34px;z-index:901;box-sizing:border-box;width:348px;max-width:calc(100vw - 16px);max-height:calc(100vh - 60px);overflow:auto;padding:0 14px 12px;border:1px solid #c9b57c;border-top:4px solid #8a5a00;border-radius:4px 4px 12px 12px;background:#fffaf0;color:#3f3310;box-shadow:0 8px 28px rgba(70,50,0,.22);font:14px/1.45 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+#demo-panel[hidden],#demo-ring[hidden]{display:none}
+#demo-panel[data-at=bl]{right:auto;left:208px}#demo-panel[data-at=tr]{bottom:auto;top:12px}#demo-panel[data-at=tl]{right:auto;left:208px;bottom:auto;top:12px}
+#demo-panel :is(p,h2){margin:0;font:inherit;color:inherit;letter-spacing:0}
+#demo-panel .dp-head{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:32px;font-size:12px;color:#7a6420}
+#demo-panel .dp-head h2{font-weight:600}
+#demo-panel .dp-line{font-size:16px;line-height:1.4;font-weight:600;margin:0 0 10px;overflow-wrap:anywhere}
+#demo-panel .dp-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#demo-panel button{all:unset;box-sizing:border-box;cursor:pointer;min-height:32px;padding:5px 11px;border:1px solid #c9b57c;border-radius:8px;background:#fff;color:#3f3310;font-size:13px;line-height:20px}
+#demo-panel button:hover{background:#f6ecd0}
+#demo-panel button.dp-main{background:#8a5a00;border-color:#8a5a00;color:#fff;font-weight:600}#demo-panel button.dp-main:hover{background:#6f4800}
+#demo-panel button.dp-x{min-height:28px;border:0;background:none;padding:2px 4px;font-size:12px;color:#7a6420;text-decoration:underline;text-underline-offset:3px}
+#demo-panel :is(button,select):focus-visible{outline:2px solid #23594b;outline-offset:2px}
+#demo-panel .dp-erp{display:grid;gap:8px}
+#demo-panel .dp-tour+.dp-erp{margin-top:12px;border-top:1px dashed #c9b57c}
+#demo-panel .dp-note{font-size:12px;line-height:1.45;color:#6b5a25}
+#demo-panel select{box-sizing:border-box;width:100%;height:34px;padding:0 8px;border:1px solid #c9b57c;border-radius:8px;background:#fff;color:#3f3310;font:13px system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+#demo-panel .dp-trail{margin-bottom:6px;display:flex;flex-wrap:wrap;gap:2px 6px;font-size:12px;color:#8b7a48}
+#demo-panel .dp-trail b{color:#3f3310;font-weight:700}
+#demo-ring{position:fixed;z-index:899;box-sizing:border-box;pointer-events:none;border:3px solid #e08a00;border-radius:12px;box-shadow:0 0 0 3px rgba(255,255,255,.85),0 0 0 9px rgba(224,138,0,.28)}
+#demo-ring.on-panel{z-index:902}
+@media(prefers-reduced-motion:no-preference){#demo-ring{animation:demo-ring 1.6s ease-in-out infinite}@keyframes demo-ring{50%{box-shadow:0 0 0 3px rgba(255,255,255,.85),0 0 0 13px rgba(224,138,0,.12)}}}
+@media(max-width:760px){#demo-panel,#demo-panel[data-at]{left:0;right:0;top:auto;bottom:22px;width:auto;max-width:none;max-height:58vh;border-radius:0;border-left:0;border-right:0;padding:0 12px 10px;box-shadow:0 -4px 18px rgba(70,50,0,.18)}#demo-panel .dp-line{font-size:15px;margin-bottom:8px}}
+html body.demo-guided:not(#a){padding-bottom:calc(22px + var(--demo-panel,0px))!important}
+@media print{#demo-panel,#demo-ring,#demo-more{display:none}}
+/* the chat page says more in the strip: short names there, on a phone the guide and a menu (⋯) with the rest */
+@media(max-width:900px){body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip .ds-do .l{display:none}body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip .ds-do .s{display:inline}}
+@media(max-width:600px){body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip :is(.ds-erp,.ds-about){display:none}body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip:not(.is-small) .ds-more{display:block}}
+/* phone, the app itself: the short note beside the market box wraps instead of widening the page */
+@media(max-width:760px){html body .app-shell.ui-v099[data-wb="v2"] .lk-lot-header-actions .lk-manual-market{flex-wrap:wrap!important;max-width:100%!important;min-width:0!important}html body .app-shell.ui-v099[data-wb="v2"] .lk-lot-header-actions .lk-manual-market small{white-space:normal!important;min-width:0!important}}

@@ -27,7 +27,9 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <script src="./i18n/runtime.js"></script>
     <script src="./mock.js"></script>
-    <script type="module" crossorigin src="./assets/main-e168727a.js"></script>
+    <link rel="stylesheet" href="./tour.css">
+    <script src="./tour.js" defer></script>
+    <script type="module" crossorigin src="./assets/main-37098e4c.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-172b2687.js">
     <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-b771600d.js">
     <link rel="modulepreload" crossorigin href="./assets/themeProps-b6f9bd33.js">
@@ -83,7 +85,6 @@ body:has(:is([data-testid="nav-chat"][aria-current=page],.chat-workspace.chat-fl
 /* closed: a small tag at the right, on the page's own ground */
 #demo-strip.is-small{left:auto;right:12px;height:20px;bottom:1px;padding:0 8px;border:1px solid #e4d9b8;border-radius:10px;box-sizing:border-box}
 #demo-strip.is-small :is(.ds-all,.ds-contact,button){display:none}
-@media(max-width:760px){#demo-strip .ds-contact{display:none}}
 @media(max-width:600px){#demo-strip{gap:7px}#demo-strip.is-small{right:6px}body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip .ds-all{display:none}}
 body:has(#demo-strip){padding-bottom:22px}
 @media(min-width:861px){html body:has(#demo-strip) .app-shell.ui-v099[data-wb][data-rail] .sidebar{height:calc(100vh - 22px)!important;min-height:0!important}}

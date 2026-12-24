@@ -2,6 +2,23 @@
 
 Newest first. Each entry is a finished build of the demo; the numbers are the versions of the app it was built from.
 
+## 0.223, fourth build
+
+- "What changes" and both READMEs compare three jobs by hand and with Order Desk: the Pedigree, the shipping e-mail, and finding COA and SDS.
+- The pages about the demo open with a picture of the app, and the three scenes come before the comparison.
+- "Follow one order" has 16 steps instead of 20: opening a page is now part of the step that needs it. On a phone the read-back after each write is brought into view.
+- On the chat page of a phone, a small menu in the strip leads to the ERP side and to the page about the demo.
+- After a reload the guide goes on from what the page shows, at every step: an emptied field is asked for again.
+- The ERP side stops where the app's own writes begin. For an order that goes through a partner, the tracking write itself sets Partner Shipped, as in the app.
+- The walkthrough picture is recorded from the guide.
+
+## 0.223, third build
+
+- "Follow one order": a guide beside the app that takes one order from the customer's mail to delivered in about two minutes. It rings the next button and moves on when the app shows the result. Back, Skip, "Do it for me" and Exit at any step; a reload keeps the place.
+- "Simulate OrderHub: advance status" in the strip: moves an order to its next status as if somebody had changed it in the ERP, and the app shows it after its next read. "Reset demo" brings the first data back.
+- Both are part of the demo, not of the app.
+- On a phone, a note beside the market box no longer widens the Print check page.
+
 ## 0.223, second build
 
 - Pages about the demo in English and Chinese (`en/`, `zh/`), each with its own link preview. The root address previews in English.
