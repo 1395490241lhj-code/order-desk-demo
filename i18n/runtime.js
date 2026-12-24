@@ -283,6 +283,8 @@ function fillStrip(){
   add("span",en?" · AI answers are scripted":" · AI 回答是预先写好的",say).className="ds-ai";
   var c=strip.getAttribute("data-contact-"+lang);
   if(c){c=JSON.parse(c);var k=add(c.href?"a":"span",c.text);if(c.href)k.href=c.href;k.className="ds-contact";}
+  var li=strip.getAttribute("data-linkedin");
+  if(li){var n=add("a","LinkedIn");n.href=li;n.target="_blank";n.rel="noopener";n.className="ds-contact ds-linkedin";}
   var about=add("a",en?"About":"关于");about.href="./"+lang+"/";about.className="ds-about";
   addSwitch();
   var x=add("button","×");x.type="button";x.className="ds-x";x.setAttribute("aria-label",en?"Make this strip small":"收起提示");x.addEventListener("click",function(){strip.classList.add("is-small");});

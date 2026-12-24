@@ -4,6 +4,8 @@
 
 一个桌面工作台，帮医药分销发货岗位的一名操作员处理订单的发货文件：从客户来信，一直到送达日期。正式版已在它的发货岗位上日常使用；据作者估算，手动编辑文件的时间减少约 80%。
 
+作者 Hongjing Liang · [LinkedIn](https://www.linkedin.com/in/hongjing-liang-5b92552a9/)
+
 | | 手工做 | 用 Order Desk |
 |---|---|---|
 | Pedigree | 填写一份约 3 分钟 | 不到 30 秒生成 |
@@ -16,7 +18,7 @@
 
 不用注册，也不用安装。**全部数据都是虚构的。** 手机上能用；电脑窗口宽 1280 像素以上效果最好。
 
-**联系：** [gorgeous331@outlook.com](mailto:gorgeous331@outlook.com)
+**联系：** [gorgeous331@outlook.com](mailto:gorgeous331@outlook.com) · [LinkedIn](https://www.linkedin.com/in/hongjing-liang-5b92552a9/) · 作者 Hongjing Liang
 
 ![概览页：今天要发的订单、卡着的事、接下来六天](media/hero-zh.png)
 
@@ -38,7 +40,7 @@
 
 ## 怎么做出来的
 
-产品要做什么、遵守哪些规则、怎样才算完成，都由作者确定；作者指挥整个工作，并审查每次发布。代码和测试由 AI 编程代理（以 Claude Code 为主）按这些规则写成：规划代理拆分一个版本，其他代理分别编写、审查和测试。
+产品要做什么、遵守哪些规则、怎样才算完成，都由作者 Hongjing Liang 确定；作者指挥整个工作，并审查每次发布。代码和测试由 AI 编程代理（以 Claude Code 为主）按这些规则写成：规划代理拆分一个版本，其他代理分别编写、审查和测试。
 
 怎样管住这些代理：
 
@@ -98,7 +100,7 @@ TypeScript 7 · React 19 · Vite 8 · StyleX · Fastify 5 · Node.js 24 · pdf-l
 2. 泄漏扫描读取要发布的每个文件，包括内嵌的文档、本文和图片的字节。出现一处没有解释的命中，发布就停止。图片画面由人或代理逐张查看。
 3. 重合检查：查找与内部文字连续六个词相同的地方。
 4. 把已知的名称故意放进副本，证明扫描能找到它们。
-5. 365 步的 Playwright 自检用中英文走遍每个页面和整个向导，在 00:10、03:00、12:00、23:50 四个时刻各完整走一遍，全部通过。出现报错、向站外发请求、违反安全策略或漏译，都算失败。
+5. 373 步的 Playwright 自检用中英文走遍每个页面和整个向导，在 00:10、03:00、12:00、23:50 四个时刻各完整走一遍，全部通过。出现报错、向站外发请求、违反安全策略或漏译，都算失败。
 
 本地运行：`python3 -m http.server`，然后打开显示的地址。
 
@@ -106,5 +108,4 @@ TypeScript 7 · React 19 · Vite 8 · StyleX · Fastify 5 · Node.js 24 · pdf-l
 
 一切都是虚构的：Order Desk、OrderHub、Larkfield Pharma、Brookmont Supply，仓库 Northgate、Eastfield、Oakdale，以及所有人名、订单、邮件和号码。药品名和承运商名是普通的公开名称。请不要输入真实的密码或公司资料；需要密码的地方随便填就可以。刷新就恢复原样；向导进行中刷新会留在当前这一步，点「重置演示」从头开始。改动记录见 [CHANGELOG.md](CHANGELOG.md)。
 
-<!-- OWNER: licence choice -->
-**许可。** 演示代码不授予任何许可：你可以在这里查看和使用演示，其他权利保留。第三方组件沿用各自的许可，见 [`licenses/`](licenses/)。
+**许可。** © 2026 Hongjing Liang。保留所有权利。本仓库公开，供查看和试用演示；不授予复用演示代码或内容的许可。第三方组件沿用各自的许可，列在 [`/licenses`](licenses/)。见 [LICENSE](LICENSE)。

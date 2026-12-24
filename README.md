@@ -4,6 +4,8 @@
 
 A desktop workbench that takes one operator at a pharma distribution shipping desk through the paperwork of an order, from the customer's mail to the delivery date. The full app is in daily use at its shipping desk and has cut the time spent manually editing shipping documents by about 80%, by the author's estimate.
 
+Built by Hongjing Liang · [LinkedIn](https://www.linkedin.com/in/hongjing-liang-5b92552a9/)
+
 | | By hand | With Order Desk |
 |---|---|---|
 | Pedigree | About 3 minutes each to fill in | Generated in under 30 seconds |
@@ -16,7 +18,7 @@ By the author's estimate. The times are for producing the draft or file; the ope
 
 No sign-up, nothing to install. **All data is fictional.** It works on a phone; a desktop window at least 1280 px wide shows it best.
 
-**Contact:** [gorgeous331@outlook.com](mailto:gorgeous331@outlook.com)
+**Contact:** [gorgeous331@outlook.com](mailto:gorgeous331@outlook.com) · [LinkedIn](https://www.linkedin.com/in/hongjing-liang-5b92552a9/) · Built by Hongjing Liang
 
 ![Overview page: orders to ship today, what is blocked, and the next six days](media/hero.png)
 
@@ -38,7 +40,7 @@ The strip at the bottom also has **Simulate OrderHub: advance status**. It stand
 
 ## How it was built
 
-The product, its rules and its acceptance criteria were defined by its author, who directed the work and reviewed each release. AI coding agents, mainly Claude Code, wrote the code and the tests under those rules: a planning agent splits up a version; other agents write, review and test it.
+The product, its rules and its acceptance criteria were defined by its author, Hongjing Liang, who directed the work and reviewed each release. AI coding agents, mainly Claude Code, wrote the code and the tests under those rules: a planning agent splits up a version; other agents write, review and test it.
 
 How the agents are kept in line:
 
@@ -98,7 +100,7 @@ What a build has to pass before it is published:
 2. A leak scan reads every published file, including embedded documents, this text and the bytes of the pictures. One unexplained hit stops the release. The pictures themselves are looked at one by one, by a person or an agent.
 3. An overlap check looks for six words in a row shared with internal texts.
 4. Known names are planted in a copy, to prove that the scan finds them.
-5. A 365-step Playwright run drives every page and the whole guide in Chinese and English. It ran in full at four times of day, 00:10, 03:00, 12:00 and 23:50, with every step passed. It fails on an error, a request that leaves the site, a policy violation or an untranslated text.
+5. A 373-step Playwright run drives every page and the whole guide in Chinese and English. It ran in full at four times of day, 00:10, 03:00, 12:00 and 23:50, with every step passed. It fails on an error, a request that leaves the site, a policy violation or an untranslated text.
 
 To run the demo locally: `python3 -m http.server`, then open the address it shows.
 
@@ -106,5 +108,4 @@ To run the demo locally: `python3 -m http.server`, then open the address it show
 
 Everything is invented: Order Desk, OrderHub, Larkfield Pharma, Brookmont Supply, the warehouses Northgate, Eastfield and Oakdale, and all people, orders, mails and numbers. Drug and carrier names are ordinary public names. Please do not type real passwords or company data; where a password is asked, any text works. Reload to reset; while the guide runs a reload keeps your place, and **Reset demo** starts over. What changed: [CHANGELOG.md](CHANGELOG.md).
 
-<!-- OWNER: licence choice -->
-**Licence.** No licence is granted for the demo code: you may view and use the demo here, and all other rights are reserved. Third-party components keep their own licences, listed in [`licenses/`](licenses/).
+**Licence.** © 2026 Hongjing Liang. All rights reserved. This repository is published for viewing and trying the demo; no licence is granted to reuse the demo's code or content. Third-party components keep their own licences, listed in [`/licenses`](licenses/). See [LICENSE](LICENSE).

@@ -16,6 +16,7 @@ h1{margin:0;max-width:22ch;font-size:clamp(32px,5.4vw,54px);font-weight:600;line
 h1:lang(zh){max-width:none;text-wrap:balance}
 .hero p{margin:16px 0 24px;max-width:78ch;font-size:17px;color:var(--ink-2)}
 .go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.by,.hero .by{margin:16px 0 0;font-size:14px;color:var(--ink-2)}
 .shot{display:block;margin-top:28px}
 .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;background:var(--soft);box-shadow:0 12px 40px rgba(24,25,28,.08)}
 .btn{display:inline-block;padding:13px 24px;border-radius:10px;background:var(--ink);color:#fff;font-weight:500;text-decoration:none}

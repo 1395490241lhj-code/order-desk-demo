@@ -10,6 +10,8 @@
 #demo-more :is(button,a){all:unset;box-sizing:border-box;cursor:pointer;padding:12px;border-radius:7px}
 #demo-more :is(button,a):hover{background:#f6ecd0}#demo-more :is(button,a):focus-visible{outline:2px solid #23594b;outline-offset:-2px}
 @media(max-width:980px){#demo-strip .ds-contact{display:none}}
+@media(max-width:1100px){#demo-strip .ds-linkedin{display:none}}
+@media(max-width:1300px){body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip .ds-linkedin{display:none}}
 @media(max-width:1180px){body:has([data-testid="nav-chat"][aria-current=page]) #demo-strip .ds-contact{display:none}}
 @media(max-width:720px){#demo-strip .ds-do .l{display:none}#demo-strip .ds-do .s{display:inline}}
 @media(max-width:600px){#demo-strip .ds-do{padding:0 6px}#demo-strip .ds-all{display:none}}

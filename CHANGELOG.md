@@ -4,6 +4,7 @@ Newest first. Each entry is a finished build of the demo; the numbers are the ve
 
 ## 0.223, fourth build
 
+- The author's name and LinkedIn on the pages about the demo and in both READMEs, a LinkedIn link in the strip, and a LICENSE file: all rights reserved.
 - "What changes" and both READMEs compare three jobs by hand and with Order Desk: the Pedigree, the shipping e-mail, and finding COA and SDS.
 - The pages about the demo open with a picture of the app, and the three scenes come before the comparison.
 - "Follow one order" has 16 steps instead of 20: opening a page is now part of the step that needs it. On a phone the read-back after each write is brought into view.
