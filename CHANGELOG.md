@@ -2,6 +2,16 @@
 
 Newest first. Each entry is a finished build of the demo; the numbers are the versions of the app it was built from.
 
+## 0.225
+
+Two versions of the app at once, 0.224 and 0.225.
+
+- Less text on every page. Hints, repeats and lines that only said "all is well" are gone or shorter; warnings, missing items and what is shown before a write have stayed.
+- Print check: only the step that is due has a dark button. Once the originals are made, their button moves into the menu.
+- When an order you were working on is not on the next page yet, Tracking says why: it is not Goods Packed in OrderHub yet.
+- "Files", "Ask AI" and "Refresh" are always in sight, not only under the pointer.
+- "Follow one order", the scenes and the pictures follow the new pages.
+
 ## 0.223, fifth build
 
 - "Three decisions": three trade-offs made while building the app, in both READMEs, with a short version on the pages about the demo.

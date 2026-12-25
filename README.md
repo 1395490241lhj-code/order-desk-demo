@@ -48,14 +48,14 @@ How the agents are kept in line:
 - **One version, one commit**, as a rule, reviewed by another agent and with tests for the behaviour it changes.
 - **CI on Windows** type-checks, tests, builds and smoke-tests the package. The ZIP that passed is the ZIP that gets signed (Ed25519) and published.
 
-Measured on the private source at version 0.223.0:
+Measured on the private source at version 0.225.0:
 
 | | |
 |---|---|
-| Latest Windows CI run in the release log (0.222.0) | 5,370 tests: 5,328 passed, 42 skipped, 0 failed |
+| Latest Windows CI run in the release log (0.224.0) | 5,389 tests: 5,344 passed, 45 skipped, 0 failed |
 | Rules enforced as invariant tests | 17 files, 35 test cases |
-| Signed releases through the auto-update channel | 28 (0.170.0 to 0.222.0) |
-| Size | about 102,700 lines of TypeScript, and 116,700 lines in 590 test files |
+| Signed releases through the auto-update channel | 30 (0.170.0 to 0.224.0) |
+| Size | about 102,800 lines of TypeScript, and 117,700 lines in 596 test files |
 
 ## Three decisions
 
@@ -81,7 +81,7 @@ Measured on the private source at version 0.223.0:
 
 **Choice.** A comparison was run first; documents that agents open only on demand did not help. So 240 documents were deleted, the author's decisions went into a single record, and the rules a machine can check became tests.
 
-**Result.** That left 27 documents, about 0.28 MB. Code that breaks one of these rules now fails a test, and the message says what to do. At version 0.223 there are 17 such test files with 35 cases.
+**Result.** That left 27 documents, about 0.28 MB. Code that breaks one of these rules now fails a test, and the message says what to do. At version 0.225 there are 17 such test files with 35 cases.
 
 ## Safety design
 
@@ -126,7 +126,7 @@ What a build has to pass before it is published:
 2. A leak scan reads every published file, including embedded documents, this text and the bytes of the pictures. One unexplained hit stops the release. The pictures themselves are looked at one by one, by a person or an agent.
 3. An overlap check looks for six words in a row shared with internal texts.
 4. Known names are planted in a copy, to prove that the scan finds them.
-5. A 373-step Playwright run drives every page and the whole guide in Chinese and English. It ran in full at four times of day, 00:10, 03:00, 12:00 and 23:50, with every step passed. It fails on an error, a request that leaves the site, a policy violation or an untranslated text.
+5. A 379-step Playwright run drives every page and the whole guide in Chinese and English. It ran in full at four times of day, 00:10, 03:00, 12:00 and 23:50, with every step passed. It fails on an error, a request that leaves the site, a policy violation or an untranslated text.
 
 To run the demo locally: `python3 -m http.server`, then open the address it shows.
 

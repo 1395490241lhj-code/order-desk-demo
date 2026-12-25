@@ -10,9 +10,12 @@ html[data-demo-lang="en"] [style*="OrderHub 发货行"]{--lk-col-1:"OrderHub shi
 html[data-demo-lang="en"] [style*="OrderHub 发票记录"]{--lk-col-2:"OrderHub invoice records"!important}
 html[data-demo-lang="en"] [style*='--lk-col-1: "订单"']{--lk-col-1:"Order"!important}
 @media(max-width:760px){html[data-demo-lang="en"] body .app-shell.ui-v099:is(.rd-glass,.ui-v099)[data-wb="v2"] .tri-row{grid-template-columns:52px minmax(0,1fr)}}
+@media(min-width:861px){html[data-demo-lang="en"] body .app-shell .lk-manual-market,html[data-demo-lang="en"] body .app-shell .lk-manual-market select{width:204px!important;max-width:none!important}}
+@media(max-width:1200px){html[data-demo-lang="en"] body .app-shell .v119-lots [data-testid="lk-stock-quantities"] small{font-size:12px!important}}
+html[data-demo-lang="en"] body .app-shell table[data-testid="lk-market-doc-list"] th:last-child{padding-left:0!important;font-size:12.5px!important;letter-spacing:-.02em!important}
 @container (width<=767px){html[data-demo-lang="en"] body .app-shell.ui-v099[data-wb=v2] .lg-ship.lk-ship-table-wrap:not(.lg-ship-cards) .lk-ship-table.lk-ship-table>tbody>tr[data-testid=lk-ship-row]>.lg-ship-date:before{content:"Ship date ";}}
 @container pedigree (width<=660px){html[data-demo-lang="en"] .app-shell.ui-v099[data-wb=v2] .lk-v100-orders .lk-market-docs:not([data-print]) .lk-pedigree-assist .lk-assist-row:not(.lk-assist-headrow)>.lk-assist-token:before{content:"Placeholder" / "";}}
-@container pedigree (width<=660px){html[data-demo-lang="en"] .app-shell.ui-v099[data-wb=v2] .lk-v100-orders .lk-market-docs:not([data-print]) .lk-pedigree-assist .lk-assist-row:not(.lk-assist-headrow)>span:nth-child(4):before{content:"Status" / "";}}
+@container pedigree (width<=660px){html[data-demo-lang="en"] .app-shell.ui-v099[data-wb=v2] .lk-v100-orders .lk-market-docs:not([data-print]) .lk-pedigree-assist .lk-assist-row:not(.lk-assist-headrow)>.lk-assist-state:before{content:"Status" / "";}}
 html[data-demo-lang="en"] body .app-shell.ui-v099:is(.rd-glass,.ui-v099)[data-wb=v2] .settings-grid button[data-zh-aria-label=刷新]{box-sizing:border-box;justify-content:center;align-items:center;width:32px;height:32px;min-height:32px;padding:0;display:inline-flex;}
 html[data-demo-lang="en"] .app-shell.ui-v099[data-wb=v2] .settings-grid button[data-zh-aria-label=刷新] svg{flex:none;width:18px;height:18px;}
 html[data-demo-lang="en"] .app-shell.ui-v099[data-wb=v2] .settings-grid button[data-zh-aria-label=刷新] svg{width:24px;height:24px;}

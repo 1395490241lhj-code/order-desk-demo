@@ -1,1 +1,0 @@
-import{Tooltip as e}from"./Tooltip-c62f7590.js";import{t}from"./jsx-runtime-b771600d.js";var n=t();function r({content:t,children:r}){return(0,n.jsx)(e,{content:t,placement:`above`,focusTrigger:`always`,children:r})}export{r as default};
