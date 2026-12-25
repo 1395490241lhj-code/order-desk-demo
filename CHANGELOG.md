@@ -2,6 +2,10 @@
 
 Newest first. Each entry is a finished build of the demo; the numbers are the versions of the app it was built from.
 
+## 0.223, fifth build
+
+- "Three decisions": three trade-offs made while building the app, in both READMEs, with a short version on the pages about the demo.
+
 ## 0.223, fourth build
 
 - The author's name and LinkedIn on the pages about the demo and in both READMEs, a LinkedIn link in the strip, and a LICENSE file: all rights reserved.

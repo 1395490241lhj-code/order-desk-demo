@@ -43,6 +43,11 @@
 <li><h3>发货邮件</h3><p><small>手工做</small> <span>打一封 2–3 分钟。</span></p><p class="now"><small>用 Order Desk</small> 草稿立即写好。</p></li>
 <li><h3>COA 和 SDS</h3><p><small>手工做</small> <span>到共享盘里找。</span></p><p class="now"><small>用 Order Desk</small> 自动找到；找不到时，应用会写明缺什么。</p></li>
 </ul><p class="note">据作者估算。时间指做出草稿或文件所用的时间，每一份仍由操作员检查。</p></div></section>
+<section id="decisions"><div class="w"><h2>三个取舍</h2><ul class="picks">
+<li><h3>写入 ERP，一次只写一行</h3><p>单号写入只改手工保存会改的那几个字段，每一行都由人确认。结果不明时，应用不重试，并锁住写入，等人看过再打开。</p></li>
+<li><h3>名称对不上时，由批号决定</h3><p>药名相近的文件夹，只有一个候选里有这个批号时才取用。否则应用什么都不取，并列出相关的文件夹。</p></li>
+<li><h3>把规则从文档搬进测试</h3><p>仓库里的文档从 266 个减到 27 个，机器能检查的规则写成了测试。代码违反规则，测试就会失败，并说明该怎么做。</p></li>
+</ul><p class="more"><a href="https://github.com/1395490241lhj-code/order-desk-demo/blob/main/README.zh-CN.md#三个取舍">在 README 里看完整的三则</a></p></div></section>
 <section><div class="w"><h2>定制一套要做什么</h2><p class="use">同样的做法也可以用在别的流程上，大致分四步。</p><ol class="steps">
 <li><h3><i>1</i>看清流程</h3><p>这份工作用到哪些系统、单据和邮件，容易在哪里出错。</p></li>
 <li><h3><i>2</i>用虚构数据做原型</h3><p>先把真实步骤点一遍，这时还不连接任何系统。</p></li>

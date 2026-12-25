@@ -57,6 +57,32 @@ Measured on the private source at version 0.223.0:
 | Signed releases through the auto-update channel | 28 (0.170.0 to 0.222.0) |
 | Size | about 102,700 lines of TypeScript, and 116,700 lines in 590 test files |
 
+## Three decisions
+
+### 1. Writing to the ERP, one row at a time
+
+**Problem.** Tracking numbers were typed into OrderHub by hand. It is a live business system, and the app cannot undo a wrong write.
+
+**Choice.** The app makes the entry; a person decides. First, a read-only tool compared one order before and after a hand save; the write changes only the few fields that save changed. The operator sees the old and new values and confirms one row. The app re-reads it before and after sending.
+
+**Result.** The tracking write is in normal use on real orders. If the row changed meanwhile, nothing is sent. After an unclear outcome nothing is retried, and writing stays locked until someone has checked OrderHub.
+
+### 2. When the names differ, the lot decides
+
+**Problem.** COA and SDS files are kept in product folders. When an order's product name had an extra part in brackets, the app reported them as missing, although the folder was there.
+
+**Choice.** The most similar name may belong to a different drug. So similarity only narrows the search to a few candidates, and the lot number settles it: a folder is used only when it alone holds that lot.
+
+**Result.** If none holds the lot, or several do, the app takes nothing and names the folders concerned. When it takes one, the page says that the names differ and the lot was the reason.
+
+### 3. Moving rules out of documents and into tests
+
+**Problem.** AI agents write the code, and the notes and rules written along the way kept piling up. The repository held 266 documents, about 4.2 MB.
+
+**Choice.** A comparison was run first; documents that agents open only on demand did not help. So 240 documents were deleted, the author's decisions went into a single record, and the rules a machine can check became tests.
+
+**Result.** That left 27 documents, about 0.28 MB. Code that breaks one of these rules now fails a test, and the message says what to do. At version 0.223 there are 17 such test files with 35 cases.
+
 ## Safety design
 
 - **Every write to the ERP is the operator's click**, on a short allowlist: the tracking number with its shipping details, together with the order's change to a shipped status; and the change to delivered, with its date. The values are shown before and after, one row is written, then read back. Marking an order delivered also files its invoice PDF.
